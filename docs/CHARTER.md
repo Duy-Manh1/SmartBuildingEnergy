@@ -1,5 +1,5 @@
 # Project Charter (bản nháp)
-
+- **Tên nhóm:** Nhóm 3.
 - **Tên dự án:** Hệ thống giám sát và tối ưu điện năng tòa nhà
 - **Repository:** https://github.com/Duy-Manh1/SmartBuildingEnergy
 - **Trưởng nhóm:** BUI DUY MANH
