@@ -31,11 +31,11 @@ Cả 5 thành viên đều tham gia lập trình.
 
 ## Cột mốc
 
-| Cột mốc | Sản phẩm bàn giao | Hạn |
+| Cột mốc | Sản phẩm bàn giao |
 |---|---|---|
-| M1: Phân tích, thiết kế | Yêu cầu, kiến trúc, mô hình dữ liệu, bản vẽ dashboard | [Ngày] |
-| M2: Phiên bản chạy được | Thu thập, lưu trữ, dashboard cơ bản | [Ngày] |
-| M3: Hoàn thiện | Cảnh báo, gợi ý, báo cáo, kiểm thử, tài liệu | [Ngày] |
+| M1: Phân tích, thiết kế | Yêu cầu, kiến trúc, mô hình dữ liệu, bản vẽ dashboard |
+| M2: Phiên bản chạy được | Thu thập, lưu trữ, dashboard cơ bản |
+| M3: Hoàn thiện | Cảnh báo, gợi ý, báo cáo, kiểm thử, tài liệu |
 
 ## Rủi ro
 
