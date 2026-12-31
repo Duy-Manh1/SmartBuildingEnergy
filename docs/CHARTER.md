@@ -3,7 +3,7 @@
 - **Tên dự án:** Hệ thống giám sát và tối ưu điện năng tòa nhà
 - **Repository:** https://github.com/Duy-Manh1/SmartBuildingEnergy
 - **Trưởng nhóm:** BUI DUY MANH
-- **Thời gian:** 31/12/2026 đến [Ngày kết thúc]
+- **Thời gian:** 31/12/2026 đến 09/05/2027
 
 ## Bối cảnh và mục tiêu
 
